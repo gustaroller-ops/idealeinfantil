@@ -1,26 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap');
 @import "tailwindcss";
 
 :root {
+  --color-brand: #0086ff;
+  --color-action: #0075e2;
+  --color-action-dark: #006acc;
+  --color-action-light: #edf8ff;
+  --color-surface: #ffffff;
+  --color-surface-low: #f0f3f4;
+  --color-text: #1e2428;
+  --color-text-muted: #697277;
+  --color-text-faint: #949ea2;
+  --color-border: #e3e8ea;
+  --color-border-mid: #d3dadd;
+  --color-success: #08a022;
+  --color-error: #d30d31;
+  --color-gold: #f9c52e;
+  --color-offer: #670cb7;
   --background: #ffffff;
-  --foreground: #171717;
+  --foreground: #1e2428;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+  --font-sans: 'Inter', system-ui, sans-serif;
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --color-brand: #0086ff;
+  --color-action: #0075e2;
+  --color-action-dark: #006acc;
+  --color-surface: #ffffff;
+  --color-surface-low: #f0f3f4;
+  --color-ink: #1e2428;
+  --color-muted: #697277;
+  --color-border: #e3e8ea;
+  --color-success: #08a022;
+  --color-error: #d30d31;
+  --color-gold: #f9c52e;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: 'Inter', system-ui, sans-serif;
+  font-feature-settings: 'tnum';
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
 }
